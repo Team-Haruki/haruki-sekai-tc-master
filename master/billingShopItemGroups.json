@@ -658,6 +658,20 @@
     "seq": 300920
   },
   {
+    "assetbundleName": "shop_300930",
+    "billingShopItemIds": [
+      300930,
+      300931,
+      300932,
+      300933,
+      300934
+    ],
+    "billingShopItemType": "costume_3d",
+    "id": 51,
+    "name": "「星星」服裝",
+    "seq": 300930
+  },
+  {
     "assetbundleName": "shop_400010",
     "billingShopItemIds": [
       400010,
@@ -670,6 +684,20 @@
     "mysekaiLiveMissionRewardGameCharacterGroupId": 2,
     "name": "[七彩慶典風] 玩偶（第1彈）的設計圖",
     "seq": 400010
+  },
+  {
+    "assetbundleName": "shop_400020",
+    "billingShopItemIds": [
+      400020,
+      400021,
+      400022,
+      400023
+    ],
+    "billingShopItemType": "mysekai_blueprint",
+    "id": 56,
+    "mysekaiLiveMissionRewardGameCharacterGroupId": 3,
+    "name": "[七彩慶典風] 玩偶（第2彈）的設計圖",
+    "seq": 400020
   },
   {
     "assetbundleName": "shop_40006",

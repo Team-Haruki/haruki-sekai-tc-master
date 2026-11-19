@@ -2541,7 +2541,7 @@
         "limitedLoginBonusId": 199
       }
     ],
-    "startAt": 1795233600000
+    "startAt": 1795147200000
   },
   {
     "assetbundleName": "christmas_2025",
@@ -5346,6 +5346,98 @@
       }
     ],
     "startAt": 1791604800000
+  },
+  {
+    "assetbundleName": "birthday2026_08",
+    "endAt": 1796745599000,
+    "id": 1129,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 1300,
+        "resourceBoxId": 1243,
+        "limitedLoginBonusId": 1129
+      }
+    ],
+    "startAt": 1796486400000
+  },
+  {
+    "assetbundleName": "birthday2026_22",
+    "endAt": 1798559999000,
+    "id": 1130,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 1301,
+        "resourceBoxId": 1244,
+        "limitedLoginBonusId": 1130
+      }
+    ],
+    "startAt": 1798300800000
+  },
+  {
+    "assetbundleName": "birthday2026_23",
+    "endAt": 1798559999000,
+    "id": 1131,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 1302,
+        "resourceBoxId": 1245,
+        "limitedLoginBonusId": 1131
+      }
+    ],
+    "startAt": 1798300800000
+  },
+  {
+    "assetbundleName": "autumn_2026",
+    "endAt": 1797350399000,
+    "id": 1132,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 1303,
+        "resourceBoxId": 1246,
+        "limitedLoginBonusId": 1132
+      },
+      {
+        "day": 2,
+        "id": 1304,
+        "resourceBoxId": 1247,
+        "limitedLoginBonusId": 1132
+      },
+      {
+        "day": 3,
+        "id": 1305,
+        "resourceBoxId": 1248,
+        "limitedLoginBonusId": 1132
+      },
+      {
+        "day": 4,
+        "id": 1306,
+        "resourceBoxId": 1249,
+        "limitedLoginBonusId": 1132
+      },
+      {
+        "day": 5,
+        "id": 1307,
+        "resourceBoxId": 1250,
+        "limitedLoginBonusId": 1132
+      },
+      {
+        "day": 6,
+        "id": 1308,
+        "resourceBoxId": 1251,
+        "limitedLoginBonusId": 1132
+      },
+      {
+        "day": 7,
+        "id": 1309,
+        "resourceBoxId": 1252,
+        "limitedLoginBonusId": 1132
+      }
+    ],
+    "startAt": 1795147200000
   },
   {
     "assetbundleName": "persona5royal_collab_2025",

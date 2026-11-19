@@ -958,5 +958,13 @@
     "name": "芋圓奶茶",
     "pronunciation": "芋圓奶茶",
     "seq": 1002
+  },
+  {
+    "assetbundleName": "penlight_1003",
+    "defaultPenlightColorId": 1,
+    "id": 1003,
+    "name": "小魔王的應援棒",
+    "pronunciation": "小魔王的應援棒",
+    "seq": 1003
   }
 ]

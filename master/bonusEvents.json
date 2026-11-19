@@ -338,5 +338,59 @@
     ],
     "startAt": 1783137600000,
     "url": "https://sf19-draftcdn-sg.ibytedtos.com/obj/ies-hotsoon-draft-sg/mktw/b0fbf1a9-6a3f-4aea-b5f4-77dc1534e4a1.html"
+  },
+  {
+    "bonusAssetbundleName": "event_bonus",
+    "bonuses": [
+      {
+        "bonusType": "rate",
+        "resourceId": 14,
+        "resourceType": "material",
+        "value": 3.0
+      },
+      {
+        "bonusType": "rate",
+        "resourceId": 17,
+        "resourceType": "material",
+        "value": 3.0
+      },
+      {
+        "bonusType": "exp_unit",
+        "value": 2.0
+      },
+      {
+        "bonusType": "exp_card",
+        "value": 2.0
+      }
+    ],
+    "endAt": 1797350399000,
+    "exBoxDailyLimit": 2,
+    "exBoxResourceBoxIds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18
+    ],
+    "id": 8,
+    "limitMissionGroupId": 31,
+    "normalBoxDailyLimit": 6,
+    "normalBoxResourceBoxIds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      15,
+      16
+    ],
+    "startAt": 1795147200000,
+    "url": "https://sf19-draftcdn-sg.ibytedtos.com/obj/ies-hotsoon-draft-sg/mktw/5ecea567-c7c1-4901-86e4-01754b75ef6d.html"
   }
 ]

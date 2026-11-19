@@ -930,6 +930,16 @@
     "seq": 1
   },
   {
+    "id": 105,
+    "limitMissionGroupId": 17,
+    "limitMissionType": "clear_all_limit_mission",
+    "requirement": 1,
+    "resourceBoxId": 400090,
+    "selectableRewardGroupId": 1001,
+    "sentence": "通過以上所有任務吧。",
+    "seq": 1
+  },
+  {
     "id": 106,
     "limitMissionGroupId": 18,
     "limitMissionType": "clear_solo_challenge_live",
@@ -1967,6 +1977,66 @@
     "resourceBoxId": 400124,
     "selectableRewardGroupId": 1008,
     "sentence": "完成所有的MEIKO紀念日慶典限時任務吧。",
+    "seq": 6
+  },
+  {
+    "id": 210,
+    "limitMissionGroupId": 31,
+    "limitMissionType": "clear_solo_challenge_live",
+    "requirement": 5,
+    "resourceBoxId": 400091,
+    "selectableRewardGroupId": 0,
+    "sentence": "通過5次「挑戰LIVE」吧。",
+    "seq": 1
+  },
+  {
+    "id": 211,
+    "limitMissionGroupId": 31,
+    "limitMissionType": "clear_multi_live",
+    "requirement": 10,
+    "resourceBoxId": 400075,
+    "selectableRewardGroupId": 0,
+    "sentence": "通過10次「多人LIVE」吧。",
+    "seq": 2
+  },
+  {
+    "id": 212,
+    "limitMissionGroupId": 31,
+    "limitMissionType": "buy_event_item",
+    "requirement": 3,
+    "resourceBoxId": 400076,
+    "selectableRewardGroupId": 0,
+    "sentence": "在活動交換所中進行3次交換吧。",
+    "seq": 3
+  },
+  {
+    "id": 213,
+    "limitMissionGroupId": 31,
+    "limitMissionType": "clear_live_boost",
+    "requirement": 30,
+    "resourceBoxId": 400077,
+    "selectableRewardGroupId": 0,
+    "sentence": "累計消耗30LIVE BONUS吧。（可以從[LIVE]->[設定]的圖示中變更LIVE BONUS的消費量）",
+    "seq": 4
+  },
+  {
+    "id": 214,
+    "limitMissionGroupId": 31,
+    "limitMissionType": "master_rank",
+    "requirement": 1,
+    "resourceBoxId": 400078,
+    "selectableRewardGroupId": 0,
+    "sentence": "提升1次成員的專精等級吧。",
+    "seq": 5
+  },
+  {
+    "id": 215,
+    "limitMissionGroupId": 31,
+    "limitMissionType": "clear_all_limit_mission",
+    "requirement": 5,
+    "resourceBoxId": 400079,
+    "selectableRewardGroupId": 0,
+    "sentence": "通過以上所有任務吧。",
     "seq": 6
   }
 ]

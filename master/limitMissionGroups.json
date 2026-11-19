@@ -284,7 +284,7 @@
   {
     "assetbundleName": "limitmission_meiko",
     "barIcon": "LimitMissionMeiko",
-    "distributionEndAt": 1795352399000,
+    "distributionEndAt": 1795093199000,
     "endAt": 1794401999000,
     "iconAssetbundleName": "limitmission_meiko",
     "id": 30,
@@ -292,6 +292,16 @@
     "name": "MEIKO纪念日限時任務",
     "seq": 34,
     "startAt": 1793689200000
+  },
+  {
+    "assetbundleName": "limitmission_miku_25",
+    "distributionEndAt": 1798300799000,
+    "endAt": 1797350399000,
+    "id": 31,
+    "keyMissionId": 215,
+    "name": "深秋嘉年華限時任務",
+    "seq": 35,
+    "startAt": 1795147200000
   },
   {
     "assetbundleName": "limitmission_miku_25",
