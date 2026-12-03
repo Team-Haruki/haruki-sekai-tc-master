@@ -3474,6 +3474,18 @@
     "resourceType": "paid_jewel"
   },
   {
+    "billingShopItemId": 30315,
+    "quantity": 3000,
+    "resourceId": 1,
+    "resourceType": "paid_jewel"
+  },
+  {
+    "billingShopItemId": 30316,
+    "quantity": 3000,
+    "resourceId": 1,
+    "resourceType": "paid_jewel"
+  },
+  {
     "billingShopItemId": 60030,
     "quantity": 0,
     "resourceId": 1,
