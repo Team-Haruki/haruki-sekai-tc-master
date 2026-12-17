@@ -16,7 +16,7 @@
           {
             "assetbundleName": "sheet_regular_something_white",
             "id": 40101,
-            "name": "白色 多姿多彩卡 標準",
+            "name": "白色 多姿多彩卡 一般",
             "panelMissionSheetGroupId": 401,
             "panelMissions": [
               {
@@ -248,7 +248,7 @@
           {
             "assetbundleName": "sheet_regular_something_blue",
             "id": 40103,
-            "name": "藍色 多姿多彩卡 標準",
+            "name": "藍色 多姿多彩卡 一般",
             "panelMissionSheetGroupId": 401,
             "panelMissions": [
               {
@@ -489,7 +489,7 @@
           {
             "assetbundleName": "sheet_regular_hardlive_white",
             "id": 40201,
-            "name": "白色 全力卡 標準",
+            "name": "白色 全力卡 一般",
             "panelMissionSheetGroupId": 402,
             "panelMissions": [
               {
@@ -721,7 +721,7 @@
           {
             "assetbundleName": "sheet_regular_hardlive_blue",
             "id": 40203,
-            "name": "藍色 全力卡 標準",
+            "name": "藍色 全力卡 一般",
             "panelMissionSheetGroupId": 402,
             "panelMissions": [
               {
@@ -1078,7 +1078,7 @@
           {
             "assetbundleName": "sheet_regular_normallive_white",
             "id": 40302,
-            "name": "白色 LIVE卡 標準",
+            "name": "白色 LIVE卡 一般",
             "panelMissionSheetGroupId": 403,
             "panelMissions": [
               {
@@ -1310,7 +1310,7 @@
           {
             "assetbundleName": "sheet_regular_normallive_blue",
             "id": 40304,
-            "name": "藍色 LIVE卡 標準",
+            "name": "藍色 LIVE卡 一般",
             "panelMissionSheetGroupId": 403,
             "panelMissions": [
               {
@@ -1557,7 +1557,7 @@
           {
             "assetbundleName": "sheet_regular_bonds_white",
             "id": 40402,
-            "name": "白色 情誼卡 標準",
+            "name": "白色 情誼卡 一般",
             "panelMissionSheetGroupId": 404,
             "panelMissions": [
               {
@@ -1801,7 +1801,7 @@
           {
             "assetbundleName": "sheet_regular_bonds_blue",
             "id": 40404,
-            "name": "藍色 情誼卡 標準",
+            "name": "藍色 情誼卡 一般",
             "panelMissionSheetGroupId": 404,
             "panelMissions": [
               {
@@ -2047,7 +2047,7 @@
           {
             "assetbundleName": "sheet_regular_login_white",
             "id": 40502,
-            "name": "白色 登入卡 標準",
+            "name": "白色 登入卡 一般",
             "panelMissionSheetGroupId": 405,
             "panelMissions": [
               {
@@ -2277,7 +2277,7 @@
           {
             "assetbundleName": "sheet_regular_login_blue",
             "id": 40504,
-            "name": "藍色 登入卡 標準",
+            "name": "藍色 登入卡 一般",
             "panelMissionSheetGroupId": 405,
             "panelMissions": [
               {
@@ -2401,7 +2401,7 @@
           {
             "assetbundleName": "sheet_standard_gachashop",
             "id": 40601,
-            "name": "商店卡 標準",
+            "name": "商店卡 一般",
             "panelMissionSheetGroupId": 406,
             "panelMissions": [
               {
@@ -2770,7 +2770,7 @@
           {
             "assetbundleName": "sheet_regular_something_green",
             "id": 50101,
-            "name": "綠色 多姿多彩卡 標準",
+            "name": "綠色 多姿多彩卡 一般",
             "panelMissionSheetGroupId": 501,
             "panelMissions": [
               {
@@ -3002,7 +3002,7 @@
           {
             "assetbundleName": "sheet_regular_something_red",
             "id": 50103,
-            "name": "紅色 多姿多彩卡 標準",
+            "name": "紅色 多姿多彩卡 一般",
             "panelMissionSheetGroupId": 501,
             "panelMissions": [
               {
@@ -3243,7 +3243,7 @@
           {
             "assetbundleName": "sheet_regular_hardlive_green",
             "id": 50201,
-            "name": "綠色 全力卡 標準",
+            "name": "綠色 全力卡 一般",
             "panelMissionSheetGroupId": 502,
             "panelMissions": [
               {
@@ -3475,7 +3475,7 @@
           {
             "assetbundleName": "sheet_regular_hardlive_red",
             "id": 50203,
-            "name": "紅色 全力卡 標準",
+            "name": "紅色 全力卡 一般",
             "panelMissionSheetGroupId": 502,
             "panelMissions": [
               {
@@ -3832,7 +3832,7 @@
           {
             "assetbundleName": "sheet_regular_normallive_green",
             "id": 50302,
-            "name": "綠色 LIVE卡 標準",
+            "name": "綠色 LIVE卡 一般",
             "panelMissionSheetGroupId": 503,
             "panelMissions": [
               {
@@ -4064,7 +4064,7 @@
           {
             "assetbundleName": "sheet_regular_normallive_red",
             "id": 50304,
-            "name": "紅色 LIVE卡 標準",
+            "name": "紅色 LIVE卡 一般",
             "panelMissionSheetGroupId": 503,
             "panelMissions": [
               {
@@ -4311,7 +4311,7 @@
           {
             "assetbundleName": "sheet_regular_bonds_green",
             "id": 50402,
-            "name": "綠色 情誼卡 標準",
+            "name": "綠色 情誼卡 一般",
             "panelMissionSheetGroupId": 504,
             "panelMissions": [
               {
@@ -4555,7 +4555,7 @@
           {
             "assetbundleName": "sheet_regular_bonds_red",
             "id": 50404,
-            "name": "紅色 情誼卡 標準",
+            "name": "紅色 情誼卡 一般",
             "panelMissionSheetGroupId": 504,
             "panelMissions": [
               {
@@ -4801,7 +4801,7 @@
           {
             "assetbundleName": "sheet_regular_login_green",
             "id": 50502,
-            "name": "綠色 登入卡 標準",
+            "name": "綠色 登入卡 一般",
             "panelMissionSheetGroupId": 505,
             "panelMissions": [
               {
@@ -5031,7 +5031,7 @@
           {
             "assetbundleName": "sheet_regular_login_red",
             "id": 50504,
-            "name": "紅色 登入卡 標準",
+            "name": "紅色 登入卡 一般",
             "panelMissionSheetGroupId": 505,
             "panelMissions": [
               {
@@ -5170,7 +5170,7 @@
           {
             "assetbundleName": "sheet_regular_something_orange",
             "id": 60101,
-            "name": "橘色 多姿多彩卡 標準",
+            "name": "橘色 多姿多彩卡 一般",
             "panelMissionSheetGroupId": 601,
             "panelMissions": [
               {
@@ -5402,7 +5402,7 @@
           {
             "assetbundleName": "sheet_regular_something_purple",
             "id": 60103,
-            "name": "紫色 多姿多彩卡 標準",
+            "name": "紫色 多姿多彩卡 一般",
             "panelMissionSheetGroupId": 601,
             "panelMissions": [
               {
@@ -5643,7 +5643,7 @@
           {
             "assetbundleName": "sheet_regular_hardlive_orange",
             "id": 60201,
-            "name": "橘色 全力卡 標準",
+            "name": "橘色 全力卡 一般",
             "panelMissionSheetGroupId": 602,
             "panelMissions": [
               {
@@ -5875,7 +5875,7 @@
           {
             "assetbundleName": "sheet_regular_hardlive_purple",
             "id": 60203,
-            "name": "紫色 全力卡 標準",
+            "name": "紫色 全力卡 一般",
             "panelMissionSheetGroupId": 602,
             "panelMissions": [
               {
@@ -6232,7 +6232,7 @@
           {
             "assetbundleName": "sheet_regular_normallive_orange",
             "id": 60302,
-            "name": "橘色 LIVE卡 標準",
+            "name": "橘色 LIVE卡 一般",
             "panelMissionSheetGroupId": 603,
             "panelMissions": [
               {
@@ -6464,7 +6464,7 @@
           {
             "assetbundleName": "sheet_regular_normallive_purple",
             "id": 60304,
-            "name": "紫色 LIVE卡 標準",
+            "name": "紫色 LIVE卡 一般",
             "panelMissionSheetGroupId": 603,
             "panelMissions": [
               {
@@ -6711,7 +6711,7 @@
           {
             "assetbundleName": "sheet_regular_bonds_orange",
             "id": 60402,
-            "name": "橘色 情誼卡 標準",
+            "name": "橘色 情誼卡 一般",
             "panelMissionSheetGroupId": 604,
             "panelMissions": [
               {
@@ -6955,7 +6955,7 @@
           {
             "assetbundleName": "sheet_regular_bonds_purple",
             "id": 60404,
-            "name": "紫色 情誼卡 標準",
+            "name": "紫色 情誼卡 一般",
             "panelMissionSheetGroupId": 604,
             "panelMissions": [
               {
@@ -7201,7 +7201,7 @@
           {
             "assetbundleName": "sheet_regular_login_orange",
             "id": 60502,
-            "name": "橘色 登入卡 標準",
+            "name": "橘色 登入卡 一般",
             "panelMissionSheetGroupId": 605,
             "panelMissions": [
               {
@@ -7431,7 +7431,7 @@
           {
             "assetbundleName": "sheet_regular_login_purple",
             "id": 60504,
-            "name": "紫色 登入卡 標準",
+            "name": "紫色 登入卡 一般",
             "panelMissionSheetGroupId": 605,
             "panelMissions": [
               {
@@ -7682,7 +7682,7 @@
           {
             "assetbundleName": "sheet_piapro_regular",
             "id": 70102,
-            "name": "虛擬歌手標準卡",
+            "name": "虛擬歌手一般卡",
             "panelMissionSheetGroupId": 701,
             "panelMissions": [
               {
@@ -8027,7 +8027,7 @@
           {
             "assetbundleName": "sheet_lightsound_regular",
             "id": 70202,
-            "name": "Leo/need標準卡",
+            "name": "Leo/need一般卡",
             "panelMissionSheetGroupId": 702,
             "panelMissions": [
               {
@@ -8372,7 +8372,7 @@
           {
             "assetbundleName": "sheet_idol_regular",
             "id": 70302,
-            "name": "MORE MORE JUMP！標準卡",
+            "name": "MORE MORE JUMP！一般卡",
             "panelMissionSheetGroupId": 703,
             "panelMissions": [
               {
@@ -8717,7 +8717,7 @@
           {
             "assetbundleName": "sheet_street_regular",
             "id": 70402,
-            "name": "Vivid BAD SQUAD標準卡",
+            "name": "Vivid BAD SQUAD一般卡",
             "panelMissionSheetGroupId": 704,
             "panelMissions": [
               {
@@ -9062,7 +9062,7 @@
           {
             "assetbundleName": "sheet_themepark_regular",
             "id": 70502,
-            "name": "Wonderlands×Showtime標準卡",
+            "name": "Wonderlands×Showtime一般卡",
             "panelMissionSheetGroupId": 705,
             "panelMissions": [
               {
@@ -9407,7 +9407,7 @@
           {
             "assetbundleName": "sheet_schoolrefusal_regular",
             "id": 70602,
-            "name": "25點，Nightcord見。標準卡",
+            "name": "25點，Nightcord見。一般卡",
             "panelMissionSheetGroupId": 706,
             "panelMissions": [
               {
@@ -9767,7 +9767,7 @@
           {
             "assetbundleName": "sheet_regular_livebonus",
             "id": 80102,
-            "name": "標準LIVE BONUS卡",
+            "name": "一般LIVE BONUS卡",
             "panelMissionSheetGroupId": 801,
             "panelMissions": [
               {
@@ -10119,7 +10119,7 @@
           {
             "assetbundleName": "sheet_regular_music",
             "id": 80202,
-            "name": "標準歌曲卡",
+            "name": "一般歌曲卡",
             "panelMissionSheetGroupId": 802,
             "panelMissions": [
               {
@@ -10478,7 +10478,7 @@
           {
             "assetbundleName": "sheet_regular_live",
             "id": 80302,
-            "name": "標準 LIVE卡",
+            "name": "一般 LIVE卡",
             "panelMissionSheetGroupId": 803,
             "panelMissions": [
               {
@@ -10823,7 +10823,7 @@
           {
             "assetbundleName": "sheet_regular_eventpoint",
             "id": 80402,
-            "name": "標準活動 P卡",
+            "name": "一般活動 P卡",
             "panelMissionSheetGroupId": 804,
             "panelMissions": [
               {
@@ -11056,7 +11056,7 @@
           {
             "assetbundleName": "sheet_standard_gachashop",
             "id": 80501,
-            "name": "標準招募・商店卡",
+            "name": "一般招募・商店卡",
             "panelMissionSheetGroupId": 805,
             "panelMissions": [
               {
@@ -12750,7 +12750,7 @@
           {
             "assetbundleName": "sheet_live_regular",
             "id": 110202,
-            "name": "LIVE卡 標準",
+            "name": "LIVE卡 一般",
             "panelMissionSheetGroupId": 1102,
             "panelMissions": [
               {
@@ -13104,7 +13104,7 @@
           {
             "assetbundleName": "sheet_try_regular",
             "id": 110302,
-            "name": "體驗卡 標準",
+            "name": "體驗卡 一般",
             "panelMissionSheetGroupId": 1103,
             "panelMissions": [
               {
@@ -13344,7 +13344,7 @@
           {
             "assetbundleName": "sheet_shop_standard",
             "id": 110401,
-            "name": "招募・商店卡 標準",
+            "name": "招募・商店卡 一般",
             "panelMissionSheetGroupId": 1104,
             "panelMissions": [
               {
@@ -14905,7 +14905,7 @@
           {
             "assetbundleName": "sheet_regular_try",
             "id": 30010202,
-            "name": "標準體驗卡",
+            "name": "一般體驗卡",
             "panelMissionSheetGroupId": 300102,
             "panelMissions": [
               {

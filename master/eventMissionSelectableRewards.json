@@ -348,5 +348,45 @@
     "groupId": 1008,
     "id": 1053,
     "resourceBoxId": 400144
+  },
+  {
+    "groupId": 1009,
+    "id": 1054,
+    "resourceBoxId": 400108
+  },
+  {
+    "groupId": 1009,
+    "id": 1055,
+    "resourceBoxId": 400109
+  },
+  {
+    "groupId": 1009,
+    "id": 1056,
+    "resourceBoxId": 400110
+  },
+  {
+    "groupId": 1009,
+    "id": 1057,
+    "resourceBoxId": 400111
+  },
+  {
+    "groupId": 1009,
+    "id": 1058,
+    "resourceBoxId": 400112
+  },
+  {
+    "groupId": 1009,
+    "id": 1059,
+    "resourceBoxId": 400113
+  },
+  {
+    "groupId": 1009,
+    "id": 1060,
+    "resourceBoxId": 400114
+  },
+  {
+    "groupId": 1009,
+    "id": 1061,
+    "resourceBoxId": 400145
   }
 ]

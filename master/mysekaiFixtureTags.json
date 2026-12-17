@@ -542,6 +542,12 @@
     "pronunciation": "ほっこりおんせん"
   },
   {
+    "id": 93,
+    "mysekaiFixtureTagType": "series",
+    "name": "聖誕",
+    "pronunciation": "くりすます"
+  },
+  {
     "id": 95,
     "mysekaiFixtureTagType": "series",
     "name": "宇宙梭",
@@ -6522,6 +6528,36 @@
     "mysekaiFixtureTagType": "none",
     "name": "日野森雫BD '26",
     "pronunciation": "ひのもりしずくばーすでーにじゅうご"
+  },
+  {
+    "id": 11002,
+    "mysekaiFixtureTagType": "none",
+    "name": "[聖誕]樹",
+    "pronunciation": "くりすますのつりー"
+  },
+  {
+    "id": 11003,
+    "mysekaiFixtureTagType": "none",
+    "name": "[聖誕]雪橇",
+    "pronunciation": "くりすますのそり"
+  },
+  {
+    "id": 11004,
+    "mysekaiFixtureTagType": "none",
+    "name": "[聖誕]禮物",
+    "pronunciation": "くりすますのぷれぜんと"
+  },
+  {
+    "id": 11005,
+    "mysekaiFixtureTagType": "none",
+    "name": "[聖誕]花圈",
+    "pronunciation": "くりすますのりーす"
+  },
+  {
+    "id": 11006,
+    "mysekaiFixtureTagType": "none",
+    "name": "[聖誕]吊燈",
+    "pronunciation": "くりすますのらいと"
   },
   {
     "id": 11007,

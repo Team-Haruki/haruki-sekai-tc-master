@@ -2530,6 +2530,56 @@
     "mysekaiCharacterTalkId": 7715
   },
   {
+    "id": 507,
+    "mainGameCharacterUnitId": 1,
+    "mysekaiCharacterTalkId": 7837
+  },
+  {
+    "id": 508,
+    "mainGameCharacterUnitId": 27,
+    "mysekaiCharacterTalkId": 7838
+  },
+  {
+    "id": 509,
+    "mainGameCharacterUnitId": 5,
+    "mysekaiCharacterTalkId": 7839
+  },
+  {
+    "id": 510,
+    "mainGameCharacterUnitId": 28,
+    "mysekaiCharacterTalkId": 7840
+  },
+  {
+    "id": 511,
+    "mainGameCharacterUnitId": 9,
+    "mysekaiCharacterTalkId": 7841
+  },
+  {
+    "id": 512,
+    "mainGameCharacterUnitId": 29,
+    "mysekaiCharacterTalkId": 7842
+  },
+  {
+    "id": 513,
+    "mainGameCharacterUnitId": 13,
+    "mysekaiCharacterTalkId": 7843
+  },
+  {
+    "id": 514,
+    "mainGameCharacterUnitId": 30,
+    "mysekaiCharacterTalkId": 7844
+  },
+  {
+    "id": 515,
+    "mainGameCharacterUnitId": 17,
+    "mysekaiCharacterTalkId": 7845
+  },
+  {
+    "id": 516,
+    "mainGameCharacterUnitId": 20,
+    "mysekaiCharacterTalkId": 7846
+  },
+  {
     "id": 528,
     "mainGameCharacterUnitId": 11,
     "mysekaiCharacterTalkId": 8094

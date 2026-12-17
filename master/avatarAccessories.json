@@ -672,6 +672,18 @@
     "seq": 10020
   },
   {
+    "assetbundleName": "accessory_1003",
+    "id": 1003,
+    "name": "鏡音鈴紀念日蛋糕頭套",
+    "seq": 10030
+  },
+  {
+    "assetbundleName": "accessory_1004",
+    "id": 1004,
+    "name": "鏡音連紀念日蛋糕頭套",
+    "seq": 10040
+  },
+  {
     "assetbundleName": "accessory_1005",
     "id": 1006,
     "name": "MEIKO紀念日蛋糕頭套",

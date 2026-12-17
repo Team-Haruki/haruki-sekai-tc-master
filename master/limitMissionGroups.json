@@ -304,6 +304,18 @@
     "startAt": 1795147200000
   },
   {
+    "assetbundleName": "limitmission_twins",
+    "barIcon": "LimitMissionTwins",
+    "distributionEndAt": 1799499599000,
+    "endAt": 1798894799000,
+    "iconAssetbundleName": "limitmission_kagami",
+    "id": 32,
+    "keyMissionId": 222,
+    "name": "鏡音铃/镜音连纪念日限定任務",
+    "seq": 36,
+    "startAt": 1798182000000
+  },
+  {
     "assetbundleName": "limitmission_miku_25",
     "distributionEndAt": 1814975999000,
     "endAt": 1813755599000,
