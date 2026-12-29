@@ -900,6 +900,18 @@
     "virtualLiveId": 434
   },
   {
+    "id": 1064,
+    "targetId": 335,
+    "virtualBoothShopType": "virtual_shop",
+    "virtualLiveId": 444
+  },
+  {
+    "id": 1065,
+    "targetId": 335,
+    "virtualBoothShopType": "virtual_shop",
+    "virtualLiveId": 447
+  },
+  {
     "id": 10001,
     "targetId": 119,
     "virtualBoothShopType": "virtual_shop",

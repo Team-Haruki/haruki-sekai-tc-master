@@ -5440,6 +5440,48 @@
     "startAt": 1795147200000
   },
   {
+    "assetbundleName": "birthday2027_04",
+    "endAt": 1799596799000,
+    "id": 1133,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 1310,
+        "resourceBoxId": 1254,
+        "limitedLoginBonusId": 1133
+      }
+    ],
+    "startAt": 1799337600000
+  },
+  {
+    "assetbundleName": "birthday2027_18",
+    "endAt": 1801238399000,
+    "id": 1134,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 1311,
+        "resourceBoxId": 1255,
+        "limitedLoginBonusId": 1134
+      }
+    ],
+    "startAt": 1800979200000
+  },
+  {
+    "assetbundleName": "birthday2027_24",
+    "endAt": 1801497599000,
+    "id": 1135,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 1312,
+        "resourceBoxId": 1256,
+        "limitedLoginBonusId": 1135
+      }
+    ],
+    "startAt": 1801238400000
+  },
+  {
     "assetbundleName": "persona5royal_collab_2025",
     "endAt": 1755100799000,
     "id": 2025,

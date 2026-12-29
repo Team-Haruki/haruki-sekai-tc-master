@@ -21861,6 +21861,306 @@
   },
   {
     "groupId": 10,
+    "id": 4398,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 10,
+    "id": 4399,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 20,
+    "id": 4400,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 20,
+    "id": 4401,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 30,
+    "id": 4402,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 30,
+    "id": 4403,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 40,
+    "id": 4404,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 40,
+    "id": 4405,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 50,
+    "id": 4406,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 50,
+    "id": 4407,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 60,
+    "id": 4408,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 60,
+    "id": 4409,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 70,
+    "id": 4410,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 70,
+    "id": 4411,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 80,
+    "id": 4412,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 80,
+    "id": 4413,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 90,
+    "id": 4414,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 90,
+    "id": 4415,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 100,
+    "id": 4416,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 100,
+    "id": 4417,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 120,
+    "id": 4418,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 120,
+    "id": 4419,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 130,
+    "id": 4420,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 130,
+    "id": 4421,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 140,
+    "id": 4422,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 140,
+    "id": 4423,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 150,
+    "id": 4424,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 150,
+    "id": 4425,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 160,
+    "id": 4426,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 160,
+    "id": 4427,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 190,
+    "id": 4428,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 190,
+    "id": 4429,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 200,
+    "id": 4430,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 200,
+    "id": 4431,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 270,
+    "id": 4432,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 270,
+    "id": 4433,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 280,
+    "id": 4434,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 280,
+    "id": 4435,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 290,
+    "id": 4436,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 290,
+    "id": 4437,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 300,
+    "id": 4438,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 300,
+    "id": 4439,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 310,
+    "id": 4440,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 310,
+    "id": 4441,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 330,
+    "id": 4442,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 330,
+    "id": 4443,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 390,
+    "id": 4444,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 390,
+    "id": 4445,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 420,
+    "id": 4446,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 420,
+    "id": 4447,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 490,
+    "id": 4448,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 490,
+    "id": 4449,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 550,
+    "id": 4450,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 550,
+    "id": 4451,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 171,
+    "id": 4452,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 171,
+    "id": 4453,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 181,
+    "id": 4454,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 181,
+    "id": 4455,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 111,
+    "id": 4456,
+    "mysekaiFixtureId": 1104
+  },
+  {
+    "groupId": 111,
+    "id": 4457,
+    "mysekaiFixtureId": 1105
+  },
+  {
+    "groupId": 10,
     "id": 4458,
     "mysekaiFixtureId": 1127
   },

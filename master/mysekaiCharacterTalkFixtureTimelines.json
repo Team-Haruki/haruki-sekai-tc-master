@@ -1828,5 +1828,11 @@
     "groupId": 335,
     "id": 339,
     "mysekaiCharacterTalkActionPointId": 3
+  },
+  {
+    "assetbundleName": "tl_env0005_fixture_bath1_ex04",
+    "groupId": 336,
+    "id": 340,
+    "mysekaiCharacterTalkActionPointId": 3
   }
 ]

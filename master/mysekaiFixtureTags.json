@@ -548,6 +548,12 @@
     "pronunciation": "くりすます"
   },
   {
+    "id": 94,
+    "mysekaiFixtureTagType": "series",
+    "name": "新年",
+    "pronunciation": "しょうがつ"
+  },
+  {
     "id": 95,
     "mysekaiFixtureTagType": "series",
     "name": "宇宙梭",
@@ -3490,109 +3496,109 @@
   {
     "id": 10495,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 一歌的玩偶/S",
+    "name": "[七彩慶典風格] 一歌的玩偶/S",
     "pronunciation": "からふぇすすたいるいちかのぬいぐるみえす"
   },
   {
     "id": 10496,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 一歌的玩偶/M",
+    "name": "[七彩慶典風格] 一歌的玩偶/M",
     "pronunciation": "からふぇすすたいるいちかのぬいぐるみえむ"
   },
   {
     "id": 10497,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 一歌的玩偶/L",
+    "name": "[七彩慶典風格] 一歌的玩偶/L",
     "pronunciation": "からふぇすすたいるいちかのぬいぐるみえる"
   },
   {
     "id": 10498,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 實乃理的玩偶/S",
+    "name": "[七彩慶典風格] 實乃理的玩偶/S",
     "pronunciation": "からふぇすすたいるみのりのぬいぐるみえす"
   },
   {
     "id": 10499,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 實乃理的玩偶/M",
+    "name": "[七彩慶典風格] 實乃理的玩偶/M",
     "pronunciation": "からふぇすすたいるみのりのぬいぐるみえむ"
   },
   {
     "id": 10500,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 實乃理的玩偶/L",
+    "name": "[七彩慶典風格] 實乃理的玩偶/L",
     "pronunciation": "からふぇすすたいるみのりのぬいぐるみえる"
   },
   {
     "id": 10501,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 心羽的玩偶/S",
+    "name": "[七彩慶典風格] 心羽的玩偶/S",
     "pronunciation": "からふぇすすたいるこはねのぬいぐるみえす"
   },
   {
     "id": 10502,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 心羽的玩偶/M",
+    "name": "[七彩慶典風格] 心羽的玩偶/M",
     "pronunciation": "からふぇすすたいるこはねのぬいぐるみえむ"
   },
   {
     "id": 10503,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 心羽的玩偶/L",
+    "name": "[七彩慶典風格] 心羽的玩偶/L",
     "pronunciation": "からふぇすすたいるこはねのぬいぐるみえる"
   },
   {
     "id": 10504,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 司的玩偶/S",
+    "name": "[七彩慶典風格] 司的玩偶/S",
     "pronunciation": "からふぇすすたいるつかさのぬいぐるみえす"
   },
   {
     "id": 10505,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 司的玩偶/M",
+    "name": "[七彩慶典風格] 司的玩偶/M",
     "pronunciation": "からふぇすすたいるつかさのぬいぐるみえむ"
   },
   {
     "id": 10506,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 司的玩偶/L",
+    "name": "[七彩慶典風格] 司的玩偶/L",
     "pronunciation": "からふぇすすたいるつかさのぬいぐるみえる"
   },
   {
     "id": 10507,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 奏的玩偶/S",
+    "name": "[七彩慶典風格] 奏的玩偶/S",
     "pronunciation": "からふぇすすたいるかなでのぬいぐるみえす"
   },
   {
     "id": 10508,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 奏的玩偶/M",
+    "name": "[七彩慶典風格] 奏的玩偶/M",
     "pronunciation": "からふぇすすたいるかなでのぬいぐるみえむ"
   },
   {
     "id": 10509,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 奏的玩偶/L",
+    "name": "[七彩慶典風格] 奏的玩偶/L",
     "pronunciation": "からふぇすすたいるかなでのぬいぐるみえる"
   },
   {
     "id": 10510,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 初音未來的玩偶/S",
+    "name": "[七彩慶典風格] 初音未來的玩偶/S",
     "pronunciation": "からふぇすすたいるみくのぬいぐるみえす"
   },
   {
     "id": 10511,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 初音未來的玩偶/M",
+    "name": "[七彩慶典風格] 初音未來的玩偶/M",
     "pronunciation": "からふぇすすたいるみくのぬいぐるみえむ"
   },
   {
     "id": 10512,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 初音未來的玩偶/L",
+    "name": "[七彩慶典風格] 初音未來的玩偶/L",
     "pronunciation": "からふぇすすたいるみくのぬいぐるみえる"
   },
   {
@@ -3874,127 +3880,127 @@
   {
     "id": 10559,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 咲希的玩偶/S",
+    "name": "[七彩慶典風格] 咲希的玩偶/S",
     "pronunciation": "からふぇすすたいるさきのぬいぐるみえす"
   },
   {
     "id": 10560,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 咲希的玩偶/M",
+    "name": "[七彩慶典風格] 咲希的玩偶/M",
     "pronunciation": "からふぇすすたいるさきのぬいぐるみえむ"
   },
   {
     "id": 10561,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 咲希的玩偶/L",
+    "name": "[七彩慶典風格] 咲希的玩偶/L",
     "pronunciation": "からふぇすすたいるさきのぬいぐるみえる"
   },
   {
     "id": 10562,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 愛莉的玩偶/S",
+    "name": "[七彩慶典風格] 愛莉的玩偶/S",
     "pronunciation": "からふぇすすたいるあいりのぬいぐるみえす"
   },
   {
     "id": 10563,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 愛莉的玩偶/M",
+    "name": "[七彩慶典風格] 愛莉的玩偶/M",
     "pronunciation": "からふぇすすたいるあいりのぬいぐるみえむ"
   },
   {
     "id": 10564,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 愛莉的玩偶/L",
+    "name": "[七彩慶典風格] 愛莉的玩偶/L",
     "pronunciation": "からふぇすすたいるあいりのぬいぐるみえる"
   },
   {
     "id": 10565,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 杏的玩偶/S",
+    "name": "[七彩慶典風格] 杏的玩偶/S",
     "pronunciation": "からふぇすすたいるあんのぬいぐるみえす"
   },
   {
     "id": 10566,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 杏的玩偶/M",
+    "name": "[七彩慶典風格] 杏的玩偶/M",
     "pronunciation": "からふぇすすたいるあんのぬいぐるみえむ"
   },
   {
     "id": 10567,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 杏的玩偶/L",
+    "name": "[七彩慶典風格] 杏的玩偶/L",
     "pronunciation": "からふぇすすたいるあんのぬいぐるみえる"
   },
   {
     "id": 10568,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 笑夢的玩偶/S",
+    "name": "[七彩慶典風格] 笑夢的玩偶/S",
     "pronunciation": "からふぇすすたいるえむのぬいぐるみえす"
   },
   {
     "id": 10569,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 笑夢的玩偶/M",
+    "name": "[七彩慶典風格] 笑夢的玩偶/M",
     "pronunciation": "からふぇすすたいるえむのぬいぐるみえむ"
   },
   {
     "id": 10570,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 笑夢的玩偶/L",
+    "name": "[七彩慶典風格] 笑夢的玩偶/L",
     "pronunciation": "からふぇすすたいるえむのぬいぐるみえる"
   },
   {
     "id": 10571,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 瑞希的玩偶/S",
+    "name": "[七彩慶典風格] 瑞希的玩偶/S",
     "pronunciation": "からふぇすすたいるみずきのぬいぐるみえす"
   },
   {
     "id": 10572,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 瑞希的玩偶/M",
+    "name": "[七彩慶典風格] 瑞希的玩偶/M",
     "pronunciation": "からふぇすすたいるみずきのぬいぐるみえむ"
   },
   {
     "id": 10573,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 瑞希的玩偶/L",
+    "name": "[七彩慶典風格] 瑞希的玩偶/L",
     "pronunciation": "からふぇすすたいるみずきのぬいぐるみえる"
   },
   {
     "id": 10574,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 鏡音鈴的玩偶/S",
+    "name": "[七彩慶典風格] 鏡音鈴的玩偶/S",
     "pronunciation": "からふぇすすたいるりんのぬいぐるみえす"
   },
   {
     "id": 10575,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 鏡音鈴的玩偶/M",
+    "name": "[七彩慶典風格] 鏡音鈴的玩偶/M",
     "pronunciation": "からふぇすすたいるりんのぬいぐるみえむ"
   },
   {
     "id": 10576,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 鏡音鈴的玩偶/L",
+    "name": "[七彩慶典風格] 鏡音鈴的玩偶/L",
     "pronunciation": "からふぇすすたいるりんのぬいぐるみえる"
   },
   {
     "id": 10577,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] MEIKO的玩偶/S",
+    "name": "[七彩慶典風格] MEIKO的玩偶/S",
     "pronunciation": "からふぇすすたいるめいこのぬいぐるみえす"
   },
   {
     "id": 10578,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] MEIKO的玩偶/M",
+    "name": "[七彩慶典風格] MEIKO的玩偶/M",
     "pronunciation": "からふぇすすたいるめいこのぬいぐるみえむ"
   },
   {
     "id": 10579,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] MEIKO的玩偶/L",
+    "name": "[七彩慶典風格] MEIKO的玩偶/L",
     "pronunciation": "からふぇすすたいるめいこのぬいぐるみえる"
   },
   {
@@ -4354,109 +4360,109 @@
   {
     "id": 10639,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 志步的玩偶/S",
+    "name": "[七彩慶典風格] 志步的玩偶/S",
     "pronunciation": "からふぇすすたいるしほのぬいぐるみえす"
   },
   {
     "id": 10640,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 志步的玩偶/M",
+    "name": "[七彩慶典風格] 志步的玩偶/M",
     "pronunciation": "からふぇすすたいるしほのぬいぐるみえむ"
   },
   {
     "id": 10641,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 志步的玩偶/L",
+    "name": "[七彩慶典風格] 志步的玩偶/L",
     "pronunciation": "からふぇすすたいるしほのぬいぐるみえる"
   },
   {
     "id": 10642,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 遙的玩偶/S",
+    "name": "[七彩慶典風格] 遙的玩偶/S",
     "pronunciation": "からふぇすすたいるはるかのぬいぐるみえす"
   },
   {
     "id": 10643,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 遙的玩偶/M",
+    "name": "[七彩慶典風格] 遙的玩偶/M",
     "pronunciation": "からふぇすすたいるはるかのぬいぐるみえむ"
   },
   {
     "id": 10644,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 遙的玩偶/L",
+    "name": "[七彩慶典風格] 遙的玩偶/L",
     "pronunciation": "からふぇすすたいるはるかのぬいぐるみえる"
   },
   {
     "id": 10645,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 冬彌的玩偶/S",
+    "name": "[七彩慶典風格] 冬彌的玩偶/S",
     "pronunciation": "からふぇすすたいるとうやのぬいぐるみえす"
   },
   {
     "id": 10646,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 冬彌的玩偶/M",
+    "name": "[七彩慶典風格] 冬彌的玩偶/M",
     "pronunciation": "からふぇすすたいるとうやのぬいぐるみえむ"
   },
   {
     "id": 10647,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 冬彌的玩偶/L",
+    "name": "[七彩慶典風格] 冬彌的玩偶/L",
     "pronunciation": "からふぇすすたいるとうやのぬいぐるみえる"
   },
   {
     "id": 10648,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 類的玩偶/S",
+    "name": "[七彩慶典風格] 類的玩偶/S",
     "pronunciation": "からふぇすすたいるるいのぬいぐるみえす"
   },
   {
     "id": 10649,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 類的玩偶/M",
+    "name": "[七彩慶典風格] 類的玩偶/M",
     "pronunciation": "からふぇすすたいるるいのぬいぐるみえむ"
   },
   {
     "id": 10650,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 類的玩偶/L",
+    "name": "[七彩慶典風格] 類的玩偶/L",
     "pronunciation": "からふぇすすたいるるいのぬいぐるみえる"
   },
   {
     "id": 10651,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 繪名的玩偶/S",
+    "name": "[七彩慶典風格] 繪名的玩偶/S",
     "pronunciation": "からふぇすすたいるえなのぬいぐるみえす"
   },
   {
     "id": 10652,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 繪名的玩偶/M",
+    "name": "[七彩慶典風格] 繪名的玩偶/M",
     "pronunciation": "からふぇすすたいるえなのぬいぐるみえむ"
   },
   {
     "id": 10653,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 繪名的玩偶/L",
+    "name": "[七彩慶典風格] 繪名的玩偶/L",
     "pronunciation": "からふぇすすたいるえなのぬいぐるみえる"
   },
   {
     "id": 10654,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 巡音流歌的玩偶/S",
+    "name": "[七彩慶典風格] 巡音流歌的玩偶/S",
     "pronunciation": "からふぇすすたいるるかのぬいぐるみえす"
   },
   {
     "id": 10655,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 巡音流歌的玩偶/M",
+    "name": "[七彩慶典風格] 巡音流歌的玩偶/M",
     "pronunciation": "からふぇすすたいるるかのぬいぐるみえむ"
   },
   {
     "id": 10656,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 巡音流歌的玩偶/L",
+    "name": "[七彩慶典風格] 巡音流歌的玩偶/L",
     "pronunciation": "からふぇすすたいるるかのぬいぐるみえる"
   },
   {
@@ -4534,127 +4540,127 @@
   {
     "id": 10669,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 穗波的玩偶/S",
+    "name": "[七彩慶典風格] 穗波的玩偶/S",
     "pronunciation": "からふぇすすたいるほなみのぬいぐるみえす"
   },
   {
     "id": 10670,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 穗波的玩偶/M",
+    "name": "[七彩慶典風格] 穗波的玩偶/M",
     "pronunciation": "からふぇすすたいるほなみのぬいぐるみえむ"
   },
   {
     "id": 10671,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 穗波的玩偶/L",
+    "name": "[七彩慶典風格] 穗波的玩偶/L",
     "pronunciation": "からふぇすすたいるほなみのぬいぐるみえる"
   },
   {
     "id": 10672,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 雫的玩偶/S",
+    "name": "[七彩慶典風格] 雫的玩偶/S",
     "pronunciation": "からふぇすすたいるしずくのぬいぐるみえす"
   },
   {
     "id": 10673,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 雫的玩偶/M",
+    "name": "[七彩慶典風格] 雫的玩偶/M",
     "pronunciation": "からふぇすすたいるしずくのぬいぐるみえむ"
   },
   {
     "id": 10674,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 雫的玩偶/L",
+    "name": "[七彩慶典風格] 雫的玩偶/L",
     "pronunciation": "からふぇすすたいるしずくのぬいぐるみえる"
   },
   {
     "id": 10675,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 彰人的玩偶/S",
+    "name": "[七彩慶典風格] 彰人的玩偶/S",
     "pronunciation": "からふぇすすたいるあきとのぬいぐるみえす"
   },
   {
     "id": 10676,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 彰人的玩偶/M",
+    "name": "[七彩慶典風格] 彰人的玩偶/M",
     "pronunciation": "からふぇすすたいるあきとのぬいぐるみえむ"
   },
   {
     "id": 10677,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 彰人的玩偶/L",
+    "name": "[七彩慶典風格] 彰人的玩偶/L",
     "pronunciation": "からふぇすすたいるあきとのぬいぐるみえる"
   },
   {
     "id": 10678,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 寧寧的玩偶/S",
+    "name": "[七彩慶典風格] 寧寧的玩偶/S",
     "pronunciation": "からふぇすすたいるねねのぬいぐるみえす"
   },
   {
     "id": 10679,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 寧寧的玩偶/M",
+    "name": "[七彩慶典風格] 寧寧的玩偶/M",
     "pronunciation": "からふぇすすたいるねねのぬいぐるみえむ"
   },
   {
     "id": 10680,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 寧寧的玩偶/L",
+    "name": "[七彩慶典風格] 寧寧的玩偶/L",
     "pronunciation": "からふぇすすたいるねねのぬいぐるみえる"
   },
   {
     "id": 10681,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 真冬的玩偶/S",
+    "name": "[七彩慶典風格] 真冬的玩偶/S",
     "pronunciation": "からふぇすすたいるまふゆのぬいぐるみえす"
   },
   {
     "id": 10682,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 真冬的玩偶/M",
+    "name": "[七彩慶典風格] 真冬的玩偶/M",
     "pronunciation": "からふぇすすたいるまふゆのぬいぐるみえむ"
   },
   {
     "id": 10683,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 真冬的玩偶/L",
+    "name": "[七彩慶典風格] 真冬的玩偶/L",
     "pronunciation": "からふぇすすたいるまふゆのぬいぐるみえる"
   },
   {
     "id": 10684,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 鏡音連的玩偶/S",
+    "name": "[七彩慶典風格] 鏡音連的玩偶/S",
     "pronunciation": "からふぇすすたいるれんのぬいぐるみえす"
   },
   {
     "id": 10685,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 鏡音連的玩偶/M",
+    "name": "[七彩慶典風格] 鏡音連的玩偶/M",
     "pronunciation": "からふぇすすたいるれんのぬいぐるみえむ"
   },
   {
     "id": 10686,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] 鏡音連的玩偶/L",
+    "name": "[七彩慶典風格] 鏡音連的玩偶/L",
     "pronunciation": "からふぇすすたいるれんのぬいぐるみえる"
   },
   {
     "id": 10687,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] KAITO的玩偶/S",
+    "name": "[七彩慶典風格] KAITO的玩偶/S",
     "pronunciation": "からふぇすすたいるかいとのぬいぐるみえす"
   },
   {
     "id": 10688,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] KAITO的玩偶/M",
+    "name": "[七彩慶典風格] KAITO的玩偶/M",
     "pronunciation": "からふぇすすたいるかいとのぬいぐるみえむ"
   },
   {
     "id": 10689,
     "mysekaiFixtureTagType": "none",
-    "name": "[七彩慶典風] KAITO的玩偶/L",
+    "name": "[七彩慶典風格] KAITO的玩偶/L",
     "pronunciation": "からふぇすすたいるかいとのぬいぐるみえる"
   },
   {
@@ -4756,109 +4762,109 @@
   {
     "id": 10706,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 初音未來的玩偶/S",
+    "name": "[限定風格 vol.1] 初音未來的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんみくのぬいぐるみえす"
   },
   {
     "id": 10707,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 初音未來的玩偶/M",
+    "name": "[限定風格 vol.1] 初音未來的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんみくのぬいぐるみえむ"
   },
   {
     "id": 10708,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 初音未來的玩偶/L",
+    "name": "[限定風格 vol.1] 初音未來的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんみくのぬいぐるみえる"
   },
   {
     "id": 10709,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 咲希的玩偶/S",
+    "name": "[限定風格 vol.1] 咲希的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんさきのぬいぐるみえす"
   },
   {
     "id": 10710,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 咲希的玩偶/M",
+    "name": "[限定風格 vol.1] 咲希的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんさきのぬいぐるみえむ"
   },
   {
     "id": 10711,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 咲希的玩偶/L",
+    "name": "[限定風格 vol.1] 咲希的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんさきのぬいぐるみえる"
   },
   {
     "id": 10712,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 遙的玩偶/S",
+    "name": "[限定風格 vol.1] 遙的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんはるかのぬいぐるみえす"
   },
   {
     "id": 10713,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 遙的玩偶/M",
+    "name": "[限定風格 vol.1] 遙的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんはるかのぬいぐるみえむ"
   },
   {
     "id": 10714,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 遙的玩偶/L",
+    "name": "[限定風格 vol.1] 遙的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんはるかのぬいぐるみえる"
   },
   {
     "id": 10715,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 杏的玩偶/S",
+    "name": "[限定風格 vol.1] 杏的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんあんのぬいぐるみえす"
   },
   {
     "id": 10716,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 杏的玩偶/M",
+    "name": "[限定風格 vol.1] 杏的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんあんのぬいぐるみえむ"
   },
   {
     "id": 10717,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 杏的玩偶/L",
+    "name": "[限定風格 vol.1] 杏的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんあんのぬいぐるみえる"
   },
   {
     "id": 10718,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 司的玩偶/S",
+    "name": "[限定風格 vol.1] 司的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんつかさのぬいぐるみえす"
   },
   {
     "id": 10719,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 司的玩偶/M",
+    "name": "[限定風格 vol.1] 司的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんつかさのぬいぐるみえむ"
   },
   {
     "id": 10720,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 司的玩偶/L",
+    "name": "[限定風格 vol.1] 司的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんつかさのぬいぐるみえる"
   },
   {
     "id": 10721,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 瑞希的玩偶/S",
+    "name": "[限定風格 vol.1] 瑞希的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんみずきのぬいぐるみえす"
   },
   {
     "id": 10722,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 瑞希的玩偶/M",
+    "name": "[限定風格 vol.1] 瑞希的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんみずきのぬいぐるみえむ"
   },
   {
     "id": 10723,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 瑞希的玩偶/L",
+    "name": "[限定風格 vol.1] 瑞希的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんみずきのぬいぐるみえる"
   },
   {
@@ -5104,235 +5110,235 @@
   {
     "id": 10764,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 一歌的玩偶/S",
+    "name": "[限定風格 vol.1] 一歌的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんいちかのぬいぐるみえす"
   },
   {
     "id": 10765,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 一歌的玩偶/M",
+    "name": "[限定風格 vol.1] 一歌的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんいちかのぬいぐるみえむ"
   },
   {
     "id": 10766,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 一歌的玩偶/L",
+    "name": "[限定風格 vol.1] 一歌的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんいちかのぬいぐるみえる"
   },
   {
     "id": 10767,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 愛莉的玩偶/S",
+    "name": "[限定風格 vol.1] 愛莉的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんあいりのぬいぐるみえす"
   },
   {
     "id": 10768,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 愛莉的玩偶/M",
+    "name": "[限定風格 vol.1] 愛莉的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんあいりのぬいぐるみえむ"
   },
   {
     "id": 10769,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 愛莉的玩偶/L",
+    "name": "[限定風格 vol.1] 愛莉的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんあいりのぬいぐるみえる"
   },
   {
     "id": 10770,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 心羽的玩偶/S",
+    "name": "[限定風格 vol.1] 心羽的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんこはねのぬいぐるみえす"
   },
   {
     "id": 10771,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 心羽的玩偶/M",
+    "name": "[限定風格 vol.1] 心羽的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんこはねのぬいぐるみえむ"
   },
   {
     "id": 10772,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 心羽的玩偶/L",
+    "name": "[限定風格 vol.1] 心羽的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんこはねのぬいぐるみえる"
   },
   {
     "id": 10773,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 類的玩偶/S",
+    "name": "[限定風格 vol.1] 類的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんるいのぬいぐるみえす"
   },
   {
     "id": 10774,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 類的玩偶/M",
+    "name": "[限定風格 vol.1] 類的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんるいのぬいぐるみえむ"
   },
   {
     "id": 10775,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 類的玩偶/L",
+    "name": "[限定風格 vol.1] 類的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんるいのぬいぐるみえる"
   },
   {
     "id": 10776,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 奏的玩偶/S",
+    "name": "[限定風格 vol.1] 奏的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんかなでのぬいぐるみえす"
   },
   {
     "id": 10777,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 奏的玩偶/M",
+    "name": "[限定風格 vol.1] 奏的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんかなでのぬいぐるみえむ"
   },
   {
     "id": 10778,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 奏的玩偶/L",
+    "name": "[限定風格 vol.1] 奏的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんかなでのぬいぐるみえる"
   },
   {
     "id": 10779,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 鏡音鈴的玩偶/S",
+    "name": "[限定風格 vol.1] 鏡音鈴的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんりんのぬいぐるみえす"
   },
   {
     "id": 10780,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 鏡音鈴的玩偶/M",
+    "name": "[限定風格 vol.1] 鏡音鈴的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんりんのぬいぐるみえむ"
   },
   {
     "id": 10781,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 鏡音鈴的玩偶/L",
+    "name": "[限定風格 vol.1] 鏡音鈴的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんりんのぬいぐるみえる"
   },
   {
     "id": 10782,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] MEIKO的玩偶/S",
+    "name": "[限定風格 vol.1] MEIKO的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんめいこのぬいぐるみえす"
   },
   {
     "id": 10783,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] MEIKO的玩偶/M",
+    "name": "[限定風格 vol.1] MEIKO的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんめいこのぬいぐるみえむ"
   },
   {
     "id": 10784,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] MEIKO的玩偶/L",
+    "name": "[限定風格 vol.1] MEIKO的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんめいこのぬいぐるみえる"
   },
   {
     "id": 10785,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 志步的玩偶/S",
+    "name": "[限定風格 vol.1] 志步的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんしほのぬいぐるみえす"
   },
   {
     "id": 10786,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 志步的玩偶/M",
+    "name": "[限定風格 vol.1] 志步的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんしほのぬいぐるみえむ"
   },
   {
     "id": 10787,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 志步的玩偶/L",
+    "name": "[限定風格 vol.1] 志步的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんしほのぬいぐるみえる"
   },
   {
     "id": 10788,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 實乃理的玩偶/S",
+    "name": "[限定風格 vol.1] 實乃理的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんみのりのぬいぐるみえす"
   },
   {
     "id": 10789,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 實乃理的玩偶/M",
+    "name": "[限定風格 vol.1] 實乃理的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんみのりのぬいぐるみえむ"
   },
   {
     "id": 10790,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 實乃理的玩偶/L",
+    "name": "[限定風格 vol.1] 實乃理的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんみのりのぬいぐるみえる"
   },
   {
     "id": 10791,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 彰人的玩偶/S",
+    "name": "[限定風格 vol.1] 彰人的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんあきとのぬいぐるみえす"
   },
   {
     "id": 10792,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 彰人的玩偶/M",
+    "name": "[限定風格 vol.1] 彰人的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんあきとのぬいぐるみえむ"
   },
   {
     "id": 10793,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 彰人的玩偶/L",
+    "name": "[限定風格 vol.1] 彰人的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんあきとのぬいぐるみえる"
   },
   {
     "id": 10794,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 笑夢的玩偶/S",
+    "name": "[限定風格 vol.1] 笑夢的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんえむのぬいぐるみえす"
   },
   {
     "id": 10795,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 笑夢的玩偶/M",
+    "name": "[限定風格 vol.1] 笑夢的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんえむのぬいぐるみえむ"
   },
   {
     "id": 10796,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 笑夢的玩偶/L",
+    "name": "[限定風格 vol.1] 笑夢的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんえむのぬいぐるみえる"
   },
   {
     "id": 10797,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 真冬的玩偶/S",
+    "name": "[限定風格 vol.1] 真冬的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんまふゆのぬいぐるみえす"
   },
   {
     "id": 10798,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 真冬的玩偶/M",
+    "name": "[限定風格 vol.1] 真冬的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんまふゆのぬいぐるみえむ"
   },
   {
     "id": 10799,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 真冬的玩偶/L",
+    "name": "[限定風格 vol.1] 真冬的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんまふゆのぬいぐるみえる"
   },
   {
     "id": 10800,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 鏡音連的玩偶/S",
+    "name": "[限定風格 vol.1] 鏡音連的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんれんのぬいぐるみえす"
   },
   {
     "id": 10801,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 鏡音連的玩偶/M",
+    "name": "[限定風格 vol.1] 鏡音連的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんれんのぬいぐるみえむ"
   },
   {
     "id": 10802,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 鏡音連的玩偶/L",
+    "name": "[限定風格 vol.1] 鏡音連的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんれんのぬいぐるみえる"
   },
   {
@@ -5428,127 +5434,127 @@
   {
     "id": 10818,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 穗波的玩偶/S",
+    "name": "[限定風格 vol.1] 穗波的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんほなみのぬいぐるみえす"
   },
   {
     "id": 10819,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 穗波的玩偶/M",
+    "name": "[限定風格 vol.1] 穗波的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんほなみのぬいぐるみえむ"
   },
   {
     "id": 10820,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 穗波的玩偶/L",
+    "name": "[限定風格 vol.1] 穗波的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんほなみのぬいぐるみえる"
   },
   {
     "id": 10821,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 雫的玩偶/S",
+    "name": "[限定風格 vol.1] 雫的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんしずくのぬいぐるみえす"
   },
   {
     "id": 10822,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 雫的玩偶/M",
+    "name": "[限定風格 vol.1] 雫的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんしずくのぬいぐるみえむ"
   },
   {
     "id": 10823,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 雫的玩偶/L",
+    "name": "[限定風格 vol.1] 雫的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんしずくのぬいぐるみえる"
   },
   {
     "id": 10824,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 冬彌的玩偶/S",
+    "name": "[限定風格 vol.1] 冬彌的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんとうやのぬいぐるみえす"
   },
   {
     "id": 10825,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 冬彌的玩偶/M",
+    "name": "[限定風格 vol.1] 冬彌的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんとうやのぬいぐるみえむ"
   },
   {
     "id": 10826,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 冬彌的玩偶/L",
+    "name": "[限定風格 vol.1] 冬彌的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんとうやのぬいぐるみえる"
   },
   {
     "id": 10827,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 寧寧的玩偶/S",
+    "name": "[限定風格 vol.1] 寧寧的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんねねのぬいぐるみえす"
   },
   {
     "id": 10828,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 寧寧的玩偶/M",
+    "name": "[限定風格 vol.1] 寧寧的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんねねのぬいぐるみえむ"
   },
   {
     "id": 10829,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 寧寧的玩偶/L",
+    "name": "[限定風格 vol.1] 寧寧的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんねねのぬいぐるみえる"
   },
   {
     "id": 10830,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 繪名的玩偶/S",
+    "name": "[限定風格 vol.1] 繪名的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんえなのぬいぐるみえす"
   },
   {
     "id": 10831,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 繪名的玩偶/M",
+    "name": "[限定風格 vol.1] 繪名的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんえなのぬいぐるみえむ"
   },
   {
     "id": 10832,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 繪名的玩偶/L",
+    "name": "[限定風格 vol.1] 繪名的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんえなのぬいぐるみえる"
   },
   {
     "id": 10833,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 巡音流歌的玩偶/S",
+    "name": "[限定風格 vol.1] 巡音流歌的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんるかのぬいぐるみえす"
   },
   {
     "id": 10834,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 巡音流歌的玩偶/M",
+    "name": "[限定風格 vol.1] 巡音流歌的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんるかのぬいぐるみえむ"
   },
   {
     "id": 10835,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] 巡音流歌的玩偶/L",
+    "name": "[限定風格 vol.1] 巡音流歌的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんるかのぬいぐるみえる"
   },
   {
     "id": 10836,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] KAITO的玩偶/S",
+    "name": "[限定風格 vol.1] KAITO的玩偶/S",
     "pronunciation": "りみてっどすたいるぼりゅーむわんかいとのぬいぐるみえす"
   },
   {
     "id": 10837,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] KAITO的玩偶/M",
+    "name": "[限定風格 vol.1] KAITO的玩偶/M",
     "pronunciation": "りみてっどすたいるぼりゅーむわんかいとのぬいぐるみえむ"
   },
   {
     "id": 10838,
     "mysekaiFixtureTagType": "none",
-    "name": "[限量設計vol.1] KAITO的玩偶/L",
+    "name": "[限定風格 vol.1] KAITO的玩偶/L",
     "pronunciation": "りみてっどすたいるぼりゅーむわんかいとのぬいぐるみえる"
   },
   {
@@ -6630,6 +6636,18 @@
     "mysekaiFixtureTagType": "none",
     "name": "鏡音連 AN '26",
     "pronunciation": "かがみねれんあにばーさりーにじゅうご"
+  },
+  {
+    "id": 11019,
+    "mysekaiFixtureTagType": "none",
+    "name": "門松",
+    "pronunciation": "かどまつ"
+  },
+  {
+    "id": 11020,
+    "mysekaiFixtureTagType": "none",
+    "name": "鏡餅",
+    "pronunciation": "かがみもち"
   },
   {
     "id": 11021,

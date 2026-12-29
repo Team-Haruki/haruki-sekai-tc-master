@@ -672,6 +672,20 @@
     "seq": 300930
   },
   {
+    "assetbundleName": "shop_300950",
+    "billingShopItemIds": [
+      300950,
+      300951,
+      300952,
+      300953,
+      300954
+    ],
+    "billingShopItemType": "costume_3d",
+    "id": 52,
+    "name": "「異國風」服裝",
+    "seq": 300950
+  },
+  {
     "assetbundleName": "shop_400010",
     "billingShopItemIds": [
       400010,
@@ -698,6 +712,20 @@
     "mysekaiLiveMissionRewardGameCharacterGroupId": 3,
     "name": "[七彩慶典風] 玩偶（第2彈）的設計圖",
     "seq": 400020
+  },
+  {
+    "assetbundleName": "shop_400030",
+    "billingShopItemIds": [
+      400030,
+      400031,
+      400032,
+      400033
+    ],
+    "billingShopItemType": "mysekai_blueprint",
+    "id": 58,
+    "mysekaiLiveMissionRewardGameCharacterGroupId": 4,
+    "name": "[七彩慶典風] 玩偶（第3彈）的設計圖",
+    "seq": 400030
   },
   {
     "assetbundleName": "shop_40006",

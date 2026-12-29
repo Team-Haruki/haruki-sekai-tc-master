@@ -8027,6 +8027,22 @@
     "mysekaiCraftType": "mysekai_fixture"
   },
   {
+    "craftTargetId": 1104,
+    "id": 1104,
+    "isAvailableWithoutPossession": false,
+    "isEnableSketch": true,
+    "isObtainedByConvert": true,
+    "mysekaiCraftType": "mysekai_fixture"
+  },
+  {
+    "craftTargetId": 1105,
+    "id": 1105,
+    "isAvailableWithoutPossession": false,
+    "isEnableSketch": true,
+    "isObtainedByConvert": true,
+    "mysekaiCraftType": "mysekai_fixture"
+  },
+  {
     "craftTargetId": 1106,
     "id": 1106,
     "isAvailableWithoutPossession": false,

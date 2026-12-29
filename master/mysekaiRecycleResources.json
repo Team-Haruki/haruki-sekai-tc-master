@@ -462,6 +462,12 @@
     "resourceType": "mysekai_material"
   },
   {
+    "id": 95,
+    "resourceBoxId": 95,
+    "resourceId": 95,
+    "resourceType": "mysekai_material"
+  },
+  {
     "id": 101,
     "resourceBoxId": 101,
     "resourceId": 1,
